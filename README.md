@@ -80,5 +80,5 @@
 
 1. **Sécurisation Immich :** Désactiver le tunnel public Cloudflare pour Immich et restreindre l'accès à Tailscale.
 2. **Reverse Proxy Nginx :** Configurer les blocs virtuels Nginx étape par étape sur le conteneur `reverse-proxy`.
-3. **Réseau & DNS (`serv-rx`) :** Finaliser la configuration de CoreDNS et Kea DHCP dès la mise en place d'un onduleur pour assurer un fonctionnement 24/7.
+3. **Réseau & DNS (`serv-rx`) :** Finaliser la configuration de CoreDNS et Kea DHCP pour le reseau local dès la mise en place d'un onduleur pour assurer un fonctionnement 24/7.
 4. **Supervision :** Configurer les exporters Prometheus pour remonter les métriques vers Grafana.
